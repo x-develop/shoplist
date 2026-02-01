@@ -1,0 +1,113 @@
+############################
+# SECURITY / SECRETS
+############################
+# Environment files
+.env
+.env.*
+*.env
+
+# Keys / certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+*.csr
+*.jks
+*.keystore
+*.mobileprovision
+AuthKey_*.p8
+
+# Common secret/config files
+secrets.*
+secret.*
+credentials.*
+creds.*
+apikeys.*
+api_keys.*
+service-account*.json
+firebase-adminsdk*.json
+
+# Google / Firebase (often contains project config; decide if you want to keep it private)
+google-services.json
+GoogleService-Info.plist
+
+############################
+# GIT / TOOLING
+############################
+# Claude / AI tooling (optional)
+.claude/
+claude.json
+CLAUDE.local.md
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+############################
+# ANDROID / GRADLE
+############################
+.gradle/
+**/.gradle/
+build/
+**/build/
+out/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore directories (if you store locally)
+keystore/
+keys/
+
+# Logs
+*.log
+
+############################
+# KOTLIN / JVM
+############################
+*.class
+*.jar
+*.war
+*.ear
+
+############################
+# iOS / XCODE
+############################
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# CocoaPods / SPM / Carthage (adjust to your setup)
+Pods/
+Carthage/Build/
+.build/
+
+############################
+# NODE / WEB (if any)
+############################
+node_modules/
+dist/
+.cache/
+.next/
+.nuxt/
+
+############################
+# OPTIONAL: NEVER COMMIT PRIVATE NOTES
+############################
+notes.private.*
+todo.private.*
